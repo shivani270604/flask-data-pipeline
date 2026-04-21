@@ -1,0 +1,16 @@
+id,name,age,course,cgpa
+1,Shivani,21,CSE,8.7
+2,Rahul,22,IT,7.9
+3,Anjali,20,ECE,8.5
+4,Kiran,23,CSE,9.1
+5,Pooja,21,IT,8.0
+2,Rahul,22,IT,7.9
+7,,19,CSE,7.2
+8,Arjun,,ECE,8.3
+9,Meena,20,CSE,8.8
+10,Vikram,24,IT,7.6
+1,Shivani,21,CSE,8.7
+12,Deepak,22,,7.4
+13,Sneha,23,ECE,9.0
+14,Amit,21,CSE,8.1
+15,Neha,20,IT,8.6

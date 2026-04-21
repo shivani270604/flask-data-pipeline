@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Data Pipeline Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 50%;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        a {
+            display: block;
+            margin: 10px;
+            padding: 10px;
+            text-decoration: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background: #0056b3;
+        }
+
+        .note {
+            margin-top: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📊 Student Data Pipeline Dashboard</h1>
+
+    <div class="card">
+        <h3>📌 Analytics APIs</h3>
+
+        <a href="/total_students" target="_blank">Total Students</a>
+        <a href="/average_age" target="_blank">Average Age</a>
+        <a href="/students_per_course" target="_blank">Students Per Course</a>
+        <a href="/high_scorers" target="_blank">High Scorers</a>
+    </div>
+
+    <div class="card">
+        <h3>📤 Upload Data</h3>
+        <p>Use Postman to upload CSV file</p>
+        <p><b>POST /upload</b></p>
+    </div>
+
+</body>
+</html>
